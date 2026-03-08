@@ -1,0 +1,612 @@
+<section class="erid-hero" id="erid-hero">
+  <div class="erid-hero__bg-glow erid-hero__bg-glow--1"></div>
+  <div class="erid-hero__bg-glow erid-hero__bg-glow--2"></div>
+
+  <div class="erid-hero__container">
+    <div class="erid-hero__content">
+      <div class="erid-hero__eyebrow">
+        Автоматизация маркировки рекламы
+      </div>
+
+      <h1 class="erid-hero__title">
+        ERID-Комбайн 3.0<br>
+        Автоматизация маркировки рекламы и отчётности в Google Таблицах
+      </h1>
+
+      <div class="erid-hero__subtitle">
+        Договоры, ERID, просмотры, акты и статистика — в одной системе без ручной рутины в кабинетах ОРД.
+      </div>
+
+      <ul class="erid-hero__bullets">
+        <li>Работа с несколькими ОРД в одной системе</li>
+        <li>Автосбор просмотров и подготовка отчётности</li>
+        <li>Личная копия Google Таблицы с вашими данными</li>
+      </ul>
+
+      <div class="erid-hero__actions">
+        <a href="#leadform" class="erid-hero__btn erid-hero__btn--primary">
+          Запросить внедрение
+        </a>
+
+        <a href="#demo" class="erid-hero__btn erid-hero__btn--secondary">
+          Смотреть демо 45 сек
+        </a>
+      </div>
+
+      <div class="erid-hero__trust">
+        <span class="erid-hero__trust-icon">🔒</span>
+        Ваши данные хранятся в вашей копии Google Таблицы
+      </div>
+    </div>
+
+    <div class="erid-hero__visual">
+      <div class="erid-hero__mockup-wrap">
+        <div class="erid-hero__mockup">
+          <img
+            src="YOUR_SCREENSHOT_URL"
+            alt="Интерфейс ERID-Комбайн"
+            class="erid-hero__mockup-img"
+          >
+        </div>
+
+        <div class="erid-hero__card erid-hero__card--top-left">
+          <div class="erid-hero__card-label">Multi-ORD</div>
+          <div class="erid-hero__card-text">VK ОРД + Яндекс ОРД</div>
+        </div>
+
+        <div class="erid-hero__card erid-hero__card--top-right">
+          <div class="erid-hero__card-label">Автосбор просмотров</div>
+          <div class="erid-hero__card-text">Telegram + VK</div>
+        </div>
+
+        <div class="erid-hero__card erid-hero__card--bottom-right">
+          <div class="erid-hero__card-label">Личная копия таблицы</div>
+          <div class="erid-hero__card-text">Данные хранятся у вас</div>
+        </div>
+
+        <div class="erid-hero__author-card">
+          <img
+            src="YOUR_AUTHOR_PHOTO_URL"
+            alt="Евгения Косых"
+            class="erid-hero__author-photo"
+          >
+          <div class="erid-hero__author-meta">
+            <div class="erid-hero__author-name">Евгения Косых</div>
+            <div class="erid-hero__author-role">Автор системы</div>
+          </div>
+        </div>
+
+        <div class="erid-hero__doodle erid-hero__doodle--1"></div>
+        <div class="erid-hero__doodle erid-hero__doodle--2"></div>
+        <div class="erid-hero__spark erid-hero__spark--1">✦</div>
+        <div class="erid-hero__spark erid-hero__spark--2">✦</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .erid-hero {
+    position: relative;
+    overflow: hidden;
+    background: #f8f5f0;
+    padding: 96px 0 88px;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  }
+
+  .erid-hero * {
+    box-sizing: border-box;
+  }
+
+  .erid-hero__container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1.02fr 1fr;
+    align-items: center;
+    gap: 44px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .erid-hero__content {
+    position: relative;
+    z-index: 3;
+  }
+
+  .erid-hero__eyebrow {
+    display: inline-flex;
+    align-items: center;
+    min-height: 42px;
+    padding: 10px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(31, 36, 48, 0.08);
+    background: rgba(255, 255, 255, 0.72);
+    color: #5a6472;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    backdrop-filter: blur(8px);
+    margin-bottom: 22px;
+  }
+
+  .erid-hero__title {
+    margin: 0;
+    color: #1f2430;
+    font-size: 64px;
+    line-height: 1.02;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    max-width: 640px;
+  }
+
+  .erid-hero__subtitle {
+    margin-top: 24px;
+    max-width: 600px;
+    color: #4f5765;
+    font-size: 22px;
+    line-height: 1.35;
+    font-weight: 500;
+  }
+
+  .erid-hero__bullets {
+    list-style: none;
+    padding: 0;
+    margin: 28px 0 0;
+    display: grid;
+    gap: 14px;
+    max-width: 560px;
+  }
+
+  .erid-hero__bullets li {
+    position: relative;
+    padding-left: 34px;
+    color: #2c3440;
+    font-size: 17px;
+    line-height: 1.45;
+    font-weight: 500;
+  }
+
+  .erid-hero__bullets li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2f80ed 0%, #4ea2ff 100%);
+    box-shadow: 0 6px 16px rgba(47, 128, 237, 0.22);
+  }
+
+  .erid-hero__bullets li::after {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 13px;
+    width: 6px;
+    height: 3px;
+    border-left: 2px solid #fff;
+    border-bottom: 2px solid #fff;
+    transform: rotate(-45deg);
+  }
+
+  .erid-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 34px;
+  }
+
+  .erid-hero__btn {
+    min-height: 58px;
+    padding: 17px 24px;
+    border-radius: 16px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s ease;
+  }
+
+  .erid-hero__btn--primary {
+    background: #2f80ed;
+    color: #fff;
+    box-shadow: 0 16px 34px rgba(47, 128, 237, 0.24);
+  }
+
+  .erid-hero__btn--primary:hover {
+    background: #256dd1;
+    transform: translateY(-2px);
+    box-shadow: 0 20px 38px rgba(47, 128, 237, 0.28);
+  }
+
+  .erid-hero__btn--secondary {
+    background: rgba(255, 255, 255, 0.82);
+    border: 1px solid rgba(31, 36, 48, 0.12);
+    color: #1f2430;
+    backdrop-filter: blur(8px);
+  }
+
+  .erid-hero__btn--secondary:hover {
+    transform: translateY(-2px);
+    border-color: rgba(31, 36, 48, 0.2);
+    box-shadow: 0 12px 26px rgba(22, 33, 43, 0.08);
+  }
+
+  .erid-hero__trust {
+    margin-top: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #6e7683;
+    font-size: 14px;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  .erid-hero__trust-icon {
+    font-size: 15px;
+    line-height: 1;
+  }
+
+  .erid-hero__visual {
+    position: relative;
+  }
+
+  .erid-hero__mockup-wrap {
+    position: relative;
+    min-height: 640px;
+  }
+
+  .erid-hero__mockup {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 620px;
+    margin-left: auto;
+    border-radius: 28px;
+    background: #ffffff;
+    border: 1px solid rgba(31, 36, 48, 0.08);
+    box-shadow: 0 24px 60px rgba(22, 33, 43, 0.12);
+    overflow: hidden;
+  }
+
+  .erid-hero__mockup-img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .erid-hero__card {
+    position: absolute;
+    z-index: 3;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid rgba(31, 36, 48, 0.08);
+    border-radius: 18px;
+    padding: 14px 16px;
+    box-shadow: 0 12px 30px rgba(22, 33, 43, 0.08);
+    backdrop-filter: blur(10px);
+  }
+
+  .erid-hero__card-label {
+    color: #1f2430;
+    font-size: 14px;
+    line-height: 1.2;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .erid-hero__card-text {
+    color: #5d6472;
+    font-size: 13px;
+    line-height: 1.35;
+    font-weight: 500;
+  }
+
+  .erid-hero__card--top-left {
+    top: -26px;
+    left: -6px;
+    width: 200px;
+  }
+
+  .erid-hero__card--top-right {
+    top: 110px;
+    right: -18px;
+    width: 210px;
+  }
+
+  .erid-hero__card--bottom-right {
+    bottom: 10px;
+    right: 24px;
+    width: 230px;
+  }
+
+  .erid-hero__author-card {
+    position: absolute;
+    left: 30px;
+    bottom: 6px;
+    z-index: 4;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    width: 250px;
+    padding: 12px 14px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(31, 36, 48, 0.08);
+    box-shadow: 0 14px 34px rgba(22, 33, 43, 0.1);
+    backdrop-filter: blur(10px);
+  }
+
+  .erid-hero__author-photo {
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid rgba(142, 35, 50, 0.12);
+  }
+
+  .erid-hero__author-name {
+    color: #1f2430;
+    font-size: 15px;
+    line-height: 1.2;
+    font-weight: 800;
+  }
+
+  .erid-hero__author-role {
+    margin-top: 4px;
+    color: #8e2332;
+    font-size: 13px;
+    line-height: 1.2;
+    font-weight: 600;
+  }
+
+  .erid-hero__bg-glow {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  .erid-hero__bg-glow--1 {
+    width: 560px;
+    height: 560px;
+    right: -80px;
+    top: -30px;
+    background: rgba(245, 225, 194, 0.55);
+  }
+
+  .erid-hero__bg-glow--2 {
+    width: 300px;
+    height: 300px;
+    right: 240px;
+    top: 120px;
+    background: rgba(190, 220, 255, 0.28);
+  }
+
+  .erid-hero__doodle {
+    position: absolute;
+    z-index: 2;
+    border: 2px solid rgba(255, 255, 255, 0.95);
+    border-color: rgba(255, 255, 255, 0.95) transparent transparent transparent;
+    border-radius: 50%;
+    pointer-events: none;
+  }
+
+  .erid-hero__doodle--1 {
+    width: 86px;
+    height: 86px;
+    top: 12px;
+    right: 180px;
+    transform: rotate(15deg);
+  }
+
+  .erid-hero__doodle--2 {
+    width: 72px;
+    height: 72px;
+    left: 12px;
+    top: 84px;
+    transform: rotate(220deg);
+  }
+
+  .erid-hero__spark {
+    position: absolute;
+    z-index: 2;
+    color: rgba(255, 255, 255, 0.95);
+    font-size: 26px;
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .erid-hero__spark--1 {
+    top: 60px;
+    right: 40px;
+  }
+
+  .erid-hero__spark--2 {
+    left: 38px;
+    top: 18px;
+  }
+
+  @media (max-width: 1199px) {
+    .erid-hero {
+      padding: 84px 0 72px;
+    }
+
+    .erid-hero__container {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+
+    .erid-hero__title {
+      font-size: 54px;
+      max-width: 760px;
+    }
+
+    .erid-hero__subtitle {
+      max-width: 760px;
+    }
+
+    .erid-hero__visual {
+      order: 2;
+    }
+
+    .erid-hero__content {
+      order: 1;
+    }
+
+    .erid-hero__mockup-wrap {
+      min-height: 620px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .erid-hero__mockup {
+      margin: 0 auto;
+    }
+
+    .erid-hero__card--top-left {
+      left: 20px;
+    }
+
+    .erid-hero__card--top-right {
+      right: 14px;
+    }
+
+    .erid-hero__author-card {
+      left: 24px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .erid-hero {
+      padding: 64px 0 54px;
+    }
+
+    .erid-hero__container {
+      padding: 0 18px;
+      gap: 28px;
+    }
+
+    .erid-hero__eyebrow {
+      font-size: 12px;
+      min-height: 38px;
+      padding: 9px 14px;
+      margin-bottom: 18px;
+    }
+
+    .erid-hero__title {
+      font-size: 36px;
+      line-height: 1.05;
+    }
+
+    .erid-hero__subtitle {
+      margin-top: 18px;
+      font-size: 17px;
+      line-height: 1.42;
+    }
+
+    .erid-hero__bullets {
+      margin-top: 22px;
+      gap: 12px;
+    }
+
+    .erid-hero__bullets li {
+      font-size: 15px;
+      padding-left: 30px;
+    }
+
+    .erid-hero__actions {
+      margin-top: 26px;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .erid-hero__btn {
+      width: 100%;
+      min-height: 54px;
+      font-size: 15px;
+    }
+
+    .erid-hero__trust {
+      margin-top: 16px;
+      font-size: 13px;
+    }
+
+    .erid-hero__mockup-wrap {
+      min-height: auto;
+      padding-top: 16px;
+      padding-bottom: 110px;
+    }
+
+    .erid-hero__mockup {
+      max-width: 100%;
+      border-radius: 22px;
+    }
+
+    .erid-hero__card {
+      padding: 12px 14px;
+      border-radius: 16px;
+    }
+
+    .erid-hero__card--top-left {
+      top: -8px;
+      left: 6px;
+      width: 170px;
+    }
+
+    .erid-hero__card--top-right {
+      top: 86px;
+      right: 0;
+      width: 170px;
+    }
+
+    .erid-hero__card--bottom-right {
+      bottom: 20px;
+      right: 8px;
+      width: 190px;
+    }
+
+    .erid-hero__author-card {
+      left: 10px;
+      bottom: 6px;
+      width: 220px;
+      padding: 10px 12px;
+    }
+
+    .erid-hero__author-photo {
+      width: 46px;
+      height: 46px;
+    }
+
+    .erid-hero__author-name {
+      font-size: 14px;
+    }
+
+    .erid-hero__author-role {
+      font-size: 12px;
+    }
+
+    .erid-hero__spark--1,
+    .erid-hero__doodle--1,
+    .erid-hero__doodle--2 {
+      display: none;
+    }
+
+    .erid-hero__spark--2 {
+      left: auto;
+      right: 18px;
+      top: 0;
+      font-size: 20px;
+    }
+  }
+</style>
